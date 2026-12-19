@@ -2,7 +2,7 @@
 
 <img src="https://avatars.githubusercontent.com/u/230936230?v=4" width="120" alt="bymire"/>
 
-# bymire :3
+# izzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzy :3
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Silkscreen&size=22&pause=1000&color=FFB6C1&center=true&vCenter=true&width=640&lines=coding+for+3%2B+years+%3A3;future+full-time+software+developer;professional+gatitio+enjoyer;meow.)](https://github.com/hdhw)
 
