@@ -23,4 +23,8 @@ currently cooking: **okakii revival** (private until its ready, house rule)
 <img src="https://github-readme-stats.vercel.app/api?username=hdhw&show_icons=true&hide_border=true&bg_color=00000000&title_color=FFB6C1&icon_color=FFB6C1&text_color=c9d1d9" height="165"/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hdhw&layout=compact&hide_border=true&bg_color=00000000&title_color=FFB6C1&text_color=c9d1d9" height="165"/>
 
+### 🏆 achievements
+![Pull Shark](https://img.shields.io/badge/Pull%20Shark-%F0%9F%A6%88-FFB6C1?style=for-the-badge)
+![YOLO](https://img.shields.io/badge/YOLO-%F0%9F%92%80-FFB6C1?style=for-the-badge)
+
 ![](https://komarev.com/ghpvc/?username=hdhw&color=FFB6C1&label=visitors+meowing)
